@@ -92,7 +92,7 @@ alter table public.guestbook enable row level security;
 
 - 공개 출력에 포함: `index.html`, `game.html`, (사용 시) 이미지. 현재 프로필 사진은 `index.html`에 base64 인라인.
 - 서버 함수: `api/guestbook.js`, `api/_supabase.js` — 정적 공개 폴더에 복사하지 않는다.
-- 배포 제외(`.vercelignore`): `.git`, `.env*`, `.kiro`, 개인 기록, `node_modules`, 스크린샷/증명사진/PDF 등.
+- 배포 제외(`.vercelignore`): `.git`, `.env*`, `.claude`, 개인 기록, `node_modules`, 스크린샷/증명사진/PDF 등.
 - 환경변수(대시보드 입력): `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`.
 - 기존 GitHub Pages 설정 파일은 삭제하지 않는다. Pages 비활성화는 저장소 설정에서 사용자가 직접 수행.
 

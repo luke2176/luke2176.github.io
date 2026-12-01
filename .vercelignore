@@ -6,8 +6,8 @@
 .env
 .env.*
 
-# Kiro 설정 / 개인 지침
-.kiro
+# Claude Code 로컬 설정·훅 (PC에서 직접 배포할 때도 올라가지 않게)
+.claude
 
 # 개인 기록 / 수업 자료
 CLAUDE.md
