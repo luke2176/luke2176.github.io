@@ -461,6 +461,7 @@
   .plist .t { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; }
   .plist .t small { font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 10px; letter-spacing: 0; }
   .plist .d { font-size: 16px; color: var(--muted); margin-top: 2px; }
+  .plist .d a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .plist .role { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: var(--accent); white-space: nowrap; }
   .plist .role .ico, .filters .ico { width: 16px; height: 16px; }
   @media (max-width: 720px) {
@@ -894,7 +895,7 @@
   // 그 외 프로젝트·활동: '모든 프로젝트·활동' 목록에 대표 프로젝트와 함께 날짜순으로 나온다
   const OTHERS = [
     { cat: 'build', date: '2026.11 – 현재', role: '개발', title: '미루', org: 'AWS 웹 서비스 · 2인 팀', roles: ['build', 'validate'],
-      desc: '미루게 되는 끼니·운동·공부를 캐릭터와의 대화로 해내게 돕는 서비스. 처음 써 본 <b>AWS</b>(S3·CloudFront·Lambda·DynamoDB·Bedrock·EventBridge·CDK)만으로 구현·배포하고, 연구실 서버 차단과 시드니 리전 제약 속에서 <b>모델 12개를 판정 사례 42개로 회귀 테스트</b>해 위험 신호를 놓치지 않는 Kimi K2.5로 결정' },
+      desc: '미루게 되는 끼니·운동·공부를 캐릭터와의 대화로 해내게 돕는 서비스. 처음 써 본 <b>AWS</b>(S3·CloudFront·Lambda·DynamoDB·Bedrock·EventBridge·CDK)만으로 구현·배포하고, 연구실 서버 차단과 시드니 리전 제약 속에서 <b>모델 12개를 판정 사례 42개로 회귀 테스트</b>해 위험 신호를 놓치지 않는 Kimi K2.5로 결정 · <a href="https://d3msd7rplu34e3.cloudfront.net/" target="_blank" rel="noopener">서비스 보기 ↗</a>' },
     { cat: 'data', date: '2026.09 – 현재 (2026.12.10 종료 예정)', role: '리서치', title: '아이트래킹 기반 광고 구매의향 실험', org: '국민대학교 UROP', roles: ['discover', 'validate'],
       desc: '실용재·쾌락재 × 실사용 환경 유무의 <b>2×2 조건</b>으로 나눠 구매의향을 비교하는 <b>인스타그램 광고 아이트래킹 실험</b> 설계, 적은 표본으로 관점을 찾는 <b>Q-Sort</b> 실습' },
     { cat: 'plan', date: '2026.09', role: 'PM·UX/UI', title: 'UniQ', org: 'AWS Kirothon', roles: ['plan'],
@@ -1006,7 +1007,8 @@
           cap: '이후 소통이 빨라지고 작업 품질도 좋아졌습니다. 상대의 상황을 고려해 과업을 나누는 것이 프로젝트 관리의 핵심이라는 것을 배웠습니다.' },
         { h: '배운 점',
           p: ['처음 기획이 막혔을 때 한계를 인정하고 문제를 다시 정의한 것이 프로젝트를 살렸습니다. 또 정보를 <b>찾게 해 주는 것</b>만큼, 무엇을 준비하고 <b>누구에게 물어보면 되는지</b> 알려 주는 것이 중요하다는 점을 배웠습니다.'] }
-      ]
+      ],
+      links: [{ label: '서비스 보기', url: 'https://konnect-virid.vercel.app' }]
     },
 
     'halal-lens': {
@@ -1068,7 +1070,8 @@
           list: ['🏆 <b>KMU x TUIT Global Startup Hackathon 2026 Grand Prize(대상)</b> 수상 (현지 교수진 심사)', '소비자는 무료(B2C 프리미엄)로 쓰고, 스캔 데이터로 한국 식품 수출기업·수입·유통사에 B2B 인사이트 대시보드·API를 제공하는 사업 모델 제안. 영어·아랍어 중심인 기존 할랄 앱이 다루지 못하는 러시아어·우즈벡어·한국어 라벨을 차별점으로 둠'] },
         { h: '배운 점',
           p: ['내가 생각한 문제가 <b>실제 이용자에게도 중요한지 먼저 확인하는 태도</b>를 배웠습니다. 그리고 AI 서비스에서 신뢰는 나중에 덧붙이는 것이 아니라, 처음부터 구조로 설계해야 한다는 것을 체감했습니다.'] }
-      ]
+      ],
+      links: [{ label: '서비스 보기', url: 'https://halal-uz.vercel.app' }]
     },
 
     'dori': {
