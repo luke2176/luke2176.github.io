@@ -948,7 +948,7 @@
   const OTHERS = [
     { cat: 'build', date: '2026.11 – 현재', role: '개발', title: '미루', org: 'AWS 웹 서비스 · 2인 팀', roles: ['build', 'validate'],
       desc: '미루게 되는 끼니·운동·공부를 캐릭터와의 대화로 해내게 돕는 서비스. 처음 써 본 <b>AWS</b>(S3·CloudFront·Lambda·DynamoDB·Bedrock·EventBridge·CDK)만으로 구현·배포하고, 연구실 서버 차단과 시드니 리전 제약 속에서 <b>모델 12개를 판정 사례 42개로 회귀 테스트</b>해 위험 신호를 놓치지 않는 Kimi K2.5로 결정 · <a href="https://d3msd7rplu34e3.cloudfront.net/" target="_blank" rel="noopener">서비스 보기 ↗</a>' },
-    { cat: 'data', date: '2026.09 – 현재 (2026.12.10 종료 예정)', role: '리서치', title: '아이트래킹 기반 광고 구매의향 실험', org: '국민대학교 UROP', roles: ['discover', 'validate'],
+    { cat: 'data', date: '2026.09 – 2026.12', role: '리서치', title: '아이트래킹 기반 광고 구매의향 실험', org: '국민대학교 UROP', roles: ['discover', 'validate'],
       desc: '실용재·쾌락재 × 실사용 환경 유무의 <b>2×2 조건</b>으로 나눠 구매의향을 비교하는 <b>인스타그램 광고 아이트래킹 실험</b> 설계, 적은 표본으로 관점을 찾는 <b>Q-Sort</b> 실습' },
     { cat: 'plan', date: '2026.09', role: 'PM·UX/UI', title: 'UniQ', org: 'AWS Kirothon', roles: ['plan'],
       desc: '대학 공지 <b>맞춤 추천</b>과 일정 관리 AI 에이전트 프로토타입' },
@@ -1382,13 +1382,12 @@
   // 지금 & 협업 방식. 바뀌면 updated 날짜도 함께 고친다.
   // 값이 비어 있는('') 항목은 화면에 나오지 않는다.
   const NOW = {
-    updated: '2026.12.04',
+    updated: '2026.12.11',
     // 팀프로젝트 합류 가능 여부와 가능한 시간. 예: '2026-2학기 팀프로젝트 합류 가능 · 평일 저녁, 주말'
     availability: '2027년 1월부터 풀타임 근무 가능 (2027년 휴학 예정)',
     // 지금 진행 중인 일
     focus: [
       { t: 'Konnect', d: 'PM, 데이터 엔지니어링 · 2026.08부터 운영 중, 후속 개발은 서버 이전 준비로 2026.11.16부터 중단' },
-      { t: '아이트래킹 기반 광고 구매의향 실험', d: '국민대학교 UROP, 리서치 · 2026.09부터 진행 중, 2026.12.10 종료 예정' },
       { t: '미루', d: 'AWS 웹 서비스, 개발 · 2026.11부터 진행 중' }
     ],
     // 작업에 쓰는 도구
