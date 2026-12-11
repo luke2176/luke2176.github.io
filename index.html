@@ -1383,7 +1383,7 @@
   // 값이 비어 있는('') 항목은 화면에 나오지 않는다.
   const NOW = {
     updated: '2026.12.11',
-    // 팀프로젝트 합류 가능 여부와 가능한 시간. 예: '2026-2학기 팀프로젝트 합류 가능 · 평일 저녁, 주말'
+    // 함께 일할 수 있는 시기(팀프로젝트·근무). 예: '2027년 1월부터 풀타임 근무 가능'
     availability: '2027년 1월부터 풀타임 근무 가능 (2027년 휴학 예정)',
     // 지금 진행 중인 일
     focus: [
@@ -1735,7 +1735,7 @@
       '<article class="now-card reveal"><h3>' + icon(ico) + title + '</h3>' + body + '</article>';
     const cards = [];
     if (NOW.availability) {
-      cards.push(card('users', '팀프로젝트 합류', '<p class="big">' + NOW.availability + '</p>'));
+      cards.push(card('users', '함께 일할 수 있는 시기', '<p class="big">' + NOW.availability + '</p>'));
     }
     if (NOW.focus && NOW.focus.length) {
       cards.push(card('clock', '지금 하는 일', '<ul>' + NOW.focus.map((f) =>
